@@ -1,4 +1,4 @@
-# 📅 Data Server - Events API
+# Data Server - Events API
 
 Uma API RESTful para gerenciamento de eventos construída em Go, seguindo os princípios de **Clean Architecture** com autenticação JWT.
 
