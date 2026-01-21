@@ -1,0 +1,34 @@
+### Signup - Create new user
+POST http://localhost:8080/api/v1/signup
+Content-Type: application/json
+
+{
+  "email": "test2@example.com",
+  "password": "password123"
+}
+
+### Signup - Invalid email format
+POST http://localhost:8080/api/v1/signup
+Content-Type: application/json
+
+{
+  "email": "invalid-email",
+  "password": "password123"
+}
+
+### Signup - Missing password
+POST http://localhost:8080/api/v1/signup
+Content-Type: application/json
+
+{
+  "email": "test2@example.com"
+}
+
+### Signup - Password too short
+POST http://localhost:8080/api/v1/signup
+Content-Type: application/json
+
+{
+  "email": "test3@example.com",
+  "password": "123"
+}
